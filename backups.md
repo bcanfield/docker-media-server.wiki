@@ -34,7 +34,7 @@ restic restore latest --target /tmp/restore  # restore latest
 
 ## What It Does
 
-- Snapshots all SQLite `.db` files to `.db.bak` before backing up (prevents corruption)
-- Excludes live database files and journals (only the safe `.bak` copies are backed up)
-- Prunes old snapshots: keeps 7 daily, 4 weekly, 3 monthly
-- Cleans up `.bak` files after backup completes
+*   Snapshots all SQLite `.db` files to `.db.bak` before backing up (prevents corruption)
+*   Excludes live database files and journals (only the safe `.bak` copies are backed up)
+*   Prunes old snapshots: keeps 7 daily, 4 weekly, 3 monthly
+*   Cleans up `.bak` files after backup completes

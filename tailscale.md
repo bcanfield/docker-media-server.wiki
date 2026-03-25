@@ -4,26 +4,26 @@
 
 ## Setup
 
-1. **Create a Tailscale account** at [tailscale.com](https://tailscale.com/) (free for personal use, up to 100 devices).
+1.  **Create a Tailscale account** at [tailscale.com](https://tailscale.com/) (free for personal use, up to 100 devices).
 
-2. **Install Tailscale on your client devices** (phone, laptop, etc.) from [tailscale.com/download](https://tailscale.com/download).
+2.  **Install Tailscale on your client devices** (phone, laptop, etc.) from [tailscale.com/download](https://tailscale.com/download).
 
-3. **Generate an auth key** at [Admin Console > Settings > Keys](https://login.tailscale.com/admin/settings/keys). Use a **reusable** key so the container can re-authenticate after restarts.
+3.  **Generate an auth key** at [Admin Console > Settings > Keys](https://login.tailscale.com/admin/settings/keys). Use a **reusable** key so the container can re-authenticate after restarts.
 
-4. **Add the key to your `.env`:**
+4.  **Add the key to your `.env`:**
 
 ```env
 TS_AUTHKEY=tskey-auth-your-key-here
 TS_HOSTNAME=media-server
 ```
 
-5. **Start (or restart) the stack:**
+5.  **Start (or restart) the stack:**
 
 ```bash
 docker compose up -d
 ```
 
-6. **Approve the node** in the [Tailscale Admin Console](https://login.tailscale.com/admin/machines) if prompted.
+6.  **Approve the node** in the [Tailscale Admin Console](https://login.tailscale.com/admin/machines) if prompted.
 
 ## Accessing Services Remotely
 
@@ -47,8 +47,8 @@ Replace `media-server` with whatever you set `TS_HOSTNAME` to. You can also use 
 
 Tailscale can provision [automatic HTTPS certificates](https://tailscale.com/kb/1153/enabling-https) for your tailnet:
 
-1. Enable HTTPS in [Admin Console > DNS](https://login.tailscale.com/admin/dns).
-2. Access services at `https://media-server.your-tailnet.ts.net:<port>`.
+1.  Enable HTTPS in [Admin Console > DNS](https://login.tailscale.com/admin/dns).
+2.  Access services at `https://media-server.your-tailnet.ts.net:<port>`.
 
 ## Enabling MagicDNS
 
